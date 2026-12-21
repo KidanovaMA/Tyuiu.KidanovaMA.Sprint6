@@ -17,7 +17,6 @@ namespace Tyuiu.KidanovaMA.Sprint6.Task1.V1
         {
             int startValue = -5;
             int stopValue = 5;
-
             double[] valueArray = ds.GetMassFunction(startValue, stopValue);
 
             textBoxResult.Text = "x\tF(x)" + Environment.NewLine;
@@ -35,11 +34,8 @@ namespace Tyuiu.KidanovaMA.Sprint6.Task1.V1
                 "Спринт 6, Таск 1, Вариант 1\n" +
                 "Функция: F(x) = cos(2x) + sin(x)/(x+2,5) + 2x\n" +
                 "Диапазон: [-5; 5], шаг 1\n" +
-                "Разработчик: Киданова М.А.\n" +
-                "Группа: ТИУи-23-1",
-                "Справка",
-                MessageBoxButtons.OK,
-                MessageBoxIcon.Information);
+                "Разработчик: Киданова М.А.",
+                "Справка", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
     }
 }
