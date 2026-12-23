@@ -12,10 +12,10 @@ namespace Tyuiu.KidanovaMA.Sprint6.Task6.V23.Test
         {
             DataService ds = new DataService();
             string tempPath = Path.GetTempFileName();
-            File.WriteAllText(tempPath, "cat dog sun sky test");
+            File.WriteAllText(tempPath, "iKDOjtfsPmw JnYbSEpE SZSxXxQbANuka EzAqSCaJNt");
 
             string res = ds.CollectTextFromFile(tempPath);
-            string wait = "sun sky test";
+            string wait = "iKDOjtfsPmw";
 
             Assert.AreEqual(wait, res);
 

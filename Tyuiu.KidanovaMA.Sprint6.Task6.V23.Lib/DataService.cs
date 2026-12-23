@@ -15,8 +15,8 @@ namespace Tyuiu.KidanovaMA.Sprint6.Task6.V23.Lib
             }
 
             string text = File.ReadAllText(path);
-            string[] words = text.Split(new[] { ' ', '\n', '\r', '\t', ',', '.', '!', '?', ';', ':' }, StringSplitOptions.RemoveEmptyEntries);
-            var filtered = words.Where(w => w.ToLower().Contains("s"));
+            string[] words = text.Split(new[] { ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+            var filtered = words.Where(w => w.Contains("s"));
             return string.Join(" ", filtered);
         }
     }
